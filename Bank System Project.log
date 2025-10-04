@@ -1,0 +1,3 @@
+﻿  Bank System Project.cpp
+C:\Users\yasme\source\repos\Bank System Project\Bank System Project\Bank System Project.cpp(27,12): warning C4101: 'balanceOrSalary': unreferenced local variable
+  Bank System Project.vcxproj -> C:\Users\yasme\source\repos\Bank System Project\x64\Debug\Bank System Project.exe
